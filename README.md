@@ -283,3 +283,12 @@ separately from merged contributions.
 ## Author
 
 Created by Farhan Palathinkal, [Cytostack](https://github.com/cytostack)
+
+
+## Compatibility
+Behavior differs across runtime versions.
+Check release notes before upgrading to new versions.
+## Contributing
+Compatibility fixes and feature PRs are appreciated.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
